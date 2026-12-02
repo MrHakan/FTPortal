@@ -1,5 +1,8 @@
 # FTPortal
 
+[![Downloads](https://img.shields.io/github/downloads/MrHakan/FTPortal/total?style=for-the-badge&logo=github&label=downloads&color=06b6d4)](https://github.com/MrHakan/FTPortal/releases)
+[![Latest release](https://img.shields.io/github/v/release/MrHakan/FTPortal?style=for-the-badge&include_prereleases&label=release&color=1f2937)](https://github.com/MrHakan/FTPortal/releases/latest)
+
 FTPortal is a local-first, multi-platform file-transfer host. The same idea is shipped in four platform folders so a laptop, Windows PC, Android phone or iPhone can temporarily host files for devices on the same local network.
 
 ## Editions
